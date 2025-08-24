@@ -1,0 +1,95 @@
+/* Styles for Raindrop Done Extension */
+
+/* Completed bookmark styling */
+.raindrop-completed {
+  opacity: 0.7;
+}
+
+.raindrop-completed .title-yyxF {
+  text-decoration: line-through;
+  color: #6D7278 !important;
+}
+
+/* Done button styling */
+.raindrop-done-btn {
+  margin-right: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.raindrop-done-btn:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+}
+
+/* Filter controls styling */
+.raindrop-filter-controls {
+  display: flex;
+  gap: 8px;
+  margin-right: 12px;
+}
+
+.raindrop-filter-btn {
+  cursor: pointer;
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.raindrop-filter-btn[data-variant="primary"] {
+  background-color: #0066CC;
+  color: white;
+}
+
+.raindrop-filter-btn[data-variant="outline"] {
+  background-color: transparent;
+  color: #6D7278;
+  border: 1px solid #E5E7EA;
+}
+
+.raindrop-filter-btn[data-variant="outline"]:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* Integration with Raindrop's existing button styles */
+.raindrop-done-btn[data-variant="outline"] {
+  background-color: transparent;
+  border: 1px solid transparent;
+  color: inherit;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  min-width: 32px;
+  padding: 0 8px;
+}
+
+.raindrop-done-btn[data-variant="outline"]:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+  border-color: rgba(0, 0, 0, 0.08);
+}
+
+/* Dark theme support */
+@media (prefers-color-scheme: dark) {
+  .raindrop-done-btn[data-variant="outline"]:hover {
+    background-color: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.08);
+  }
+  
+  .raindrop-filter-btn[data-variant="outline"] {
+    color: #9CA3AF;
+    border-color: #374151;
+  }
+  
+  .raindrop-filter-btn[data-variant="outline"]:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .raindrop-filter-controls {
+    display: none;
+  }
+}
